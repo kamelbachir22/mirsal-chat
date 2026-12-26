@@ -1,0 +1,17 @@
+{
+  "name": "mirsal-chat",
+  "version": "1.0.0",
+  "description": "مرسال - منصة تواصل ومحادثة فورية حقيقية باللغة العربية",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["chat", "arabic", "socket.io", "realtime", "messaging"],
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.1.0",
+    "multer": "^2.0.2",
+    "socket.io": "^4.8.1"
+  }
+}
